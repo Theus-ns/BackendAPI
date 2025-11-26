@@ -1,0 +1,7 @@
+POST http://localhost:3000/hello 
+Content-Type: application/json
+
+{
+    "id":"123456",
+    "name":"user teste"
+}

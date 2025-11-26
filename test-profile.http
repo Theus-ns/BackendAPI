@@ -1,0 +1,22 @@
+POST http://localhost:3000/api/profiles
+Content-Type: application/json
+
+{
+    "userId": 10,
+    "fullName": "joao jose",
+    "birthDate": "2025-12-02T00:00:00.000Z",
+    "avatarUrl": "http://teste.com"
+}
+
+###
+GET http://localhost:3000/api/profiles/
+
+###
+PUT http://localhost:3000/api/profiles/6
+Content-Type: application/json
+
+{
+    "fullName": "joao mario",
+    "birthDate": "2025-11-02T00:00:00.000Z",
+    "avatarUrl": "http://teste.com"
+}

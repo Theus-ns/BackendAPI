@@ -1,0 +1,33 @@
+POST http://localhost:3000/api/users
+Content-Type: application/json
+
+{
+"name": "margarida  ",
+"email": "marga1@upf.br",
+"passwordHash": "abc1253"
+}
+
+
+###
+
+GET http://localhost:3000/Api/users
+
+
+###
+
+PUT http://localhost:3000/Api/users/1
+Content-Type: application/json
+
+{
+
+    "name":"Paty",
+    "email":"Paty@email.com",
+    "passwordHash": "abc123"
+
+    
+}
+
+
+###
+
+DELETE  http://localhost:3000/Api/users/2
